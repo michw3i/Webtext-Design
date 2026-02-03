@@ -1,0 +1,373 @@
+<!--Looks like you're ready to get making with Pitt Fuego Webtext Generator. Good luck. Let's remember a few basics:
+
+1. If you haven't worked through an introductory project like "I Am...A Project in Becoming," please do so. It will give you the basic skills to use this webtext generator.
+2. Use HTML5 compatible file formats.
+3. Reduce image size when possible. 
+4. Keep asset names simple and machine readable. We recommend camelCase. 
+5. Match asset name and file type in your code. Be case sensitive. 
+6. Consider accessibility: Use alt-text to describe images for the visually impaired, be descriptive when labeling links, and use clear button language. 
+7. Be respectful of your own and others' privacy. 
+8. Consult W3 or Stack Overflow when our code is not working or you need it to do something more than it's doing.
+9. When you make a mistake, Control Z, Control Z, Control Z...
+10. Publish, share, spread the love!-->
+
+<!--BTW. You can leave these hidden HTML text fields be, or delete them. They are but road signs, absent from the larger design-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>Pitt Fuego</title>
+<link rel="icon" type="image/jpg" href="favicon.jpg">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" type="text/css" href="style.css">
+<!--We've added Google Fonts to The Webtext Generator. Go to https://www.w3schools.com/howto/howto_google_fonts.asp to find fonts and add them to this stylesheet link and to the html selector on style.css-->
+<link href='https://fonts.googleapis.com/css?family=Roboto' rel='stylesheet'>
+</head>
+
+
+<body>
+
+<!-- START SCREEN -->
+<div id="start" class="screen">
+    <div class="hero-image">
+      <div class="hero-text">
+          <h1>🍕 Pizza Quest</h1>
+          <h2>Help deliver the pizza!</h2>
+      </div>
+    </div>
+
+    <div class="text-block" style="text-align: left">
+      <h2>The pizza's fate lies in your hands...</h2>
+        <p>Hello! My name is Tony and I need your help to deliver your pizza. Your delicious pepperoni pizza is fresh out of the oven and ready to go. Throughout this journey you will answer a series of questions to help me get to your house! You will have two options on each page. <b>Make sure you pick the right choice or the pizza will never arrive!</b> Please help me deliver it before it gets cold!</p>
+    </div>
+
+    <div class="button-box">
+        <a href="#" class="button" onclick="showScreen('question1'); return false;">Start Delivery!</a>
+    </div>
+</div>
+
+
+<!-- QUESTION 1 -->
+<div id="question1" class="screen" style="display:none;">
+    <div class="hero-image">
+      <div class="hero-text">
+          <h1>Question 1</h1>
+          
+      </div>
+    </div>
+
+    <div class="text-block" style="text-align: left">
+      <h2>Which way should I go?</h2>
+        <p>I just left the pizza shop with your hot pepperoni pizza! But there's a fork in the road ahead. My GPS isn't working! Should I turn left toward Maple Street or right toward Oak Avenue? The pizza is still hot... but not for long!</p>
+    </div>
+
+    <div class="button-box">
+        <a href="#" class="button" onclick="showScreen('wrongTurn'); return false;">Go Left to Maple Street</a>
+        <a href="#" class="button" onclick="showScreen('question2'); return false;">Go Right to Oak Avenue</a>
+    </div>
+</div>
+
+<!-- WRONG TURN - BAD ENDING -->
+<div id="wrongTurn" class="screen" style="display:none;">
+    <div class="hero-image">
+      <div class="hero-text">
+          <h1>❌ Wrong Turn!</h1>
+          <h2>Bad Ending</h2>
+      </div>
+    </div>
+
+    <div class="text-block" style="text-align: left">
+      <h2>You chose the wrong road...</h2>
+        <p>I turned left onto Maple Street... But this is the WRONG WAY! I drove around for 30 minutes trying to find your house. The pizza got cold. Then I got lost in a maze of suburban streets. Then my scooter ran out of gas. Your pizza arrived cold and soggy 2 hours later. You had to order from a different restaurant. Everyone is sad.</p>
+    </div>
+
+    <div class="button-box">
+        <a href="#" class="button" onclick="showScreen('start'); return false;">Try Again</a>
+    </div>
+
+    <div class="footer">
+        <p><i>Bad Ending: The Wrong Turn</i></p>
+    </div>
+</div>
+
+<!-- QUESTION 2 -->
+<div id="question2" class="screen" style="display:none;">
+    <div class="hero-image">
+      <div class="hero-text">
+          <h1>Question 2</h1>
+          <h2>Traffic light</h2>
+      </div>
+    </div>
+
+    <div class="text-block" style="text-align: left">
+      <h2>What should I do at this light?</h2>
+        <p>Great! Oak Avenue was the right choice! I'm getting closer to your house! But now I'm approaching a traffic light and it just turned yellow! I'm in a hurry because your pizza is getting colder every second. But there's a cop car behind me. Should I speed through the yellow light or wait for green?</p>
+    </div>
+
+    <div class="button-box">
+        <a href="#" class="button" onclick="showScreen('accident'); return false;">Speed Through!</a>
+        <a href="#" class="button" onclick="showScreen('question3'); return false;">Wait for Green Light</a>
+    </div>
+</div>
+
+<!-- ACCIDENT - BAD ENDING -->
+<div id="accident" class="screen" style="display:none;">
+    <div class="hero-image">
+      <div class="hero-text">
+          <h1>💥 Crash!</h1>
+          <h2>Bad Ending</h2>
+      </div>
+    </div>
+
+    <div class="text-block" style="text-align: left">
+      <h2>You chose to speed through...</h2>
+        <p>I tried to speed through the yellow light... But it turned red! Another car came through the intersection and I had to swerve! I crashed my scooter into a fire hydrant! Water everywhere! The pizza box flew through the air and landed in a puddle! Your pizza is now a soggy, waterlogged mess floating in the street. The cop gave me a ticket. Everyone is disappointed.</p>
+    </div>
+
+    <div class="button-box">
+        <a href="#" class="button" onclick="showScreen('start'); return false;">Try Again</a>
+    </div>
+
+    <div class="footer">
+        <p><i>Bad Ending: The Accident</i></p>
+    </div>
+</div>
+
+<!-- QUESTION 3 -->
+<div id="question3" class="screen" style="display:none;">
+    <div class="hero-image">
+      <div class="hero-text">
+          <h1>Question 3</h1>
+          <h2>Which house?</h2>
+      </div>
+    </div>
+
+    <div class="text-block" style="text-align: left">
+      <h2>I'm on your street!</h2>
+        <p>Perfect! I waited for the green light and now I'm on your street! The pizza is still warm (barely!). I can see your street sign: Elm Drive! But I see TWO houses with similar numbers. One is 742 Elm Drive (blue house) and one is 724 Elm Drive (red house). My order receipt is smudged and I can't read the address clearly! Which house is yours?</p>
+    </div>
+
+    <div class="button-box">
+        <a href="#" class="button" onclick="showScreen('wrongHouse'); return false;">The Blue House (742)</a>
+        <a href="#" class="button" onclick="showScreen('success'); return false;">The Red House (724)</a>
+    </div>
+</div>
+
+<!-- WRONG HOUSE - BAD ENDING -->
+<div id="wrongHouse" class="screen" style="display:none;">
+    <div class="hero-image">
+      <div class="hero-text">
+          <h1>😱 Wrong House!</h1>
+          <h2>Bad Ending</h2>
+      </div>
+    </div>
+
+    <div class="text-block" style="text-align: left">
+      <h2>You picked the wrong house...</h2>
+        <p>I knocked on the blue house door... An angry old man opened it. "I didn't order pizza!" he yelled. Then his three large dogs ran out and chased me down the street! I dropped the pizza while running away! It landed face-down on the sidewalk! Your pizza is now on the ground, covered in dirt, being eaten by squirrels. You never got your dinner.</p>
+    </div>
+
+    <div class="button-box">
+        <a href="#" class="button" onclick="showScreen('start'); return false;">Try Again</a>
+    </div>
+
+    <div class="footer">
+        <p><i>Bad Ending: The Wrong Address</i></p>
+    </div>
+</div>
+
+<!-- SUCCESS - GOOD ENDING -->
+<div id="success" class="screen" style="display:none;">
+    <div class="hero-image">
+      <div class="hero-text">
+          <h1>🎉 Success!</h1>
+          <h2>Pizza Delivered!</h2>
+      </div>
+    </div>
+
+    <div class="text-block" style="text-align: left">
+      <h2>You made all the right choices!</h2>
+        <p>YES! The red house was the right one! I knocked on your door and you answered with a big smile! Your pepperoni pizza arrived hot, fresh, and perfectly intact! You gave me a great tip! I got promoted to head delivery driver! The pizza shop became the most successful in the city! Everyone is happy! Thanks for helping me deliver your pizza!</p>
+    </div>
+
+    <div class="button-box">
+        <a href="#" class="button" onclick="showScreen('start'); return false;">Play Again!</a>
+    </div>
+
+    <div class="footer">
+        <p><i>Good Ending: Mission Accomplished!</i></p>
+    </div>
+</div>
+
+<div class="footer">
+    <p>Built with <a href="https://pitt-fuego.github.io/Pitt-Fuego-Coding-Tools/">Pitt Fuego</a></p>
+</div>
+
+  
+
+<div class="logo">
+  <img src="fuego.jpg" alt="Pitt Fuego Flame" width="25%">
+  <p><b>generated by <a href="https://pitt-fuego.github.io/Pitt-Fuego-Coding-Tools/">Pitt Fuego</a></b></p>
+  <p><em>Why make a spark when you can light a fire?</em></p>
+</div>
+
+<script>
+function showScreen(screenId) {
+    // Hide all screens
+    var screens = document.querySelectorAll('.screen');
+    for (var i = 0; i < screens.length; i++) {
+        screens[i].style.display = 'none';
+    }
+    // Show selected screen
+    document.getElementById(screenId).style.display = 'block';
+    // Scroll to top
+    window.scrollTo(0, 0);
+}
+</script>
+
+  </body>
+     </html>
+
+
+
+       <!--Looking to add components? You've come to the right place. Copy and paste Code Snippets and add to the body section. Adjust class CSS properties on style.css.
+
+
+    ***Add Text Block***
+
+    (Format textblock using inline styling: text-align: left, center, justify, right. To improve accessibility, always left-align text longer than three lines; Format text: <i>italics</i>; <b>bold</b>; <u>underline</u>; <mark>highlight</mark>; <sup>superscript</sup>; <sub>subscript</sub>; Link Website: <a href="link">LinkName</a>; Line Breaks: <br></br>;
+
+  <div class="text-block" style="text-align: left">
+    <h2>Header</h2>
+       <p>We recommend using our mobile-ready text sizing. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+  </div>
+
+
+
+    ***Add Pull Quote***
+
+    (Format text: Italics: <i>italics</i>; Bold: <b>bold</b>. Change font and font size using CSS)
+
+  <div class="pull-quote" style="text-align: center">
+    <h2>Excepteur sint occaecat cupidatat non proident!</h2>
+  </div>
+
+
+
+    ***Bulleted Points or List***
+
+    (Nest within text-block or style using CSS. Change <ul> to <ol> in HTML to switch from unordered list to ordered list.)
+
+  <div>
+    <ul>
+      <li>first</li>
+      <li>second</li>
+      <li>third</li>
+    </ul>
+  </div>
+
+
+
+    ***Add Link that Looks Like a Button***
+
+    (Clearly label link action. For more stylings, find button-box class properties on style.css)
+
+  <div class="button-box">
+    <a href="https://pitt-fuego.github.io/Pitt-Fuego-Coding-Tools/" class="button">Go to Fuego</a>
+  </div>
+
+
+
+    ***Add CSS Flexbox Container with Placeholder Images***
+
+    (Add or subtract columns. Control column width using CSS.)
+
+  <div class="flexbox-container">
+    <div class="row">
+        <div class="column">
+            <img src="pgrid1.jpg" alt="describe the image HERE for accessibility purposes">
+            <img src="pgrid2.jpg" alt="describe the image HERE for accessibility purposes">
+        </div>
+        <div class="column">
+            <img src="pgrid3.jpg" alt="describe the image HERE for accessibility purposes">
+            <img src="pgrid4.jpg" alt="describe the image HERE for accessibility purposes">
+        </div>
+        <div class="column">
+            <img src="pgrid5.jpg" alt="describe the image HERE for accessibility purposes">
+            <img src="pgrid6.jpg" alt="describe the image HERE for accessibility purposes">
+        </div>
+    </div>
+        <p><i>Add a caption.</i></p>
+  </div>
+
+
+
+    ***Add Image Frame and Filters***
+
+    (Control image width using inline styling. Adjust "frame" class properties using CSS.)
+
+  <img class="frame" src="hero.jpg" width="50%" alt="describe the image HERE for accessibility purposes">
+    <div class="caption">
+      <p><i>Add a caption</i></p>
+    </div>
+  
+
+
+
+    ***Add Polaroid***
+
+    (Control image width using CSS.)
+
+  <div class="polaroid">
+    <img src="polaroid.jpg" alt="describe the image HERE for accessibility purposes">
+      <div class="polaroid-caption">
+        <p><i>Add a caption</i></p>
+      </div>
+  </div>
+
+
+
+      ***Add Image Container with Text Box***
+
+      (Control Image Container properties using CSS.)
+
+  <div class="image-container">
+    <img src="fuego.jpg" alt="describe image here">
+      <div class="image-container-text">
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+      </div>
+  </div>
+
+
+
+    ***Add Parallax Window***
+
+      (Adjust window height using parallax class on style.css)
+
+  <div class="parallax"></div>
+    <div class="caption">
+      <p><i>Add a caption.</i></p>
+  </div>
+
+
+
+     ***Embed YouTube Video***
+
+  <div class="video">
+    <div class="video-container">
+         <iframe width="560" height="315" src="https://www.youtube.com/embed/cmocHqJ2UvI?si=C6YuF1xIC3rMRX56" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+    </div>
+         <p>Add a caption.</p>
+  </div>
+
+
+    ***Add Copyright Footer***
+
+  <div class="footer">
+    <p><i>Copyright Your Name, Year.</i></p>
+  </div>
+
+
+
+    ***Need something that's not here? Go to https://www.w3schools.com to find all kinds of resources to facilitate your code learning.***
